@@ -1,39 +1,189 @@
 {
   "ok": true,
   "todos": [
-    {"id": "ch-1", "group": "CH 엄마 가방", "text": "지갑", "done": false},
-    {"id": "ch-2", "group": "CH 엄마 가방", "text": "충전기·보조배터리", "done": false},
-    {"id": "ch-3", "group": "CH 엄마 가방", "text": "아이 간식", "done": false},
-    {"id": "ch-4", "group": "CH 엄마 가방", "text": "물티슈", "done": false},
-    {"id": "ch-5", "group": "CH 엄마 가방", "text": "핫팩·장갑", "done": false},
-    {"id": "ch-6", "group": "CH 엄마 가방", "text": "목도리·귀덮개", "done": false},
-    {"id": "st-1", "group": "숙소 가방", "text": "세 식구 날짜별 옷 지퍼백", "done": false},
-    {"id": "st-2", "group": "숙소 가방", "text": "세면도구", "done": false},
-    {"id": "st-3", "group": "숙소 가방", "text": "상비약", "done": false},
-    {"id": "st-4", "group": "숙소 가방", "text": "H 편한 옷 (수영복 불필요)", "done": false},
-    {"id": "ja-1", "group": "J 아빠 가방", "text": "서류 (2명분)", "done": false},
-    {"id": "ja-2", "group": "J 아빠 가방", "text": "현금·지갑", "done": false},
-    {"id": "ja-3", "group": "J 아빠 가방", "text": "아이 간식", "done": false},
-    {"id": "ja-4", "group": "J 아빠 가방", "text": "아이 여벌옷 1벌", "done": false},
-    {"id": "ja-5", "group": "J 아빠 가방", "text": "물티슈", "done": false},
-    {"id": "ja-6", "group": "J 아빠 가방", "text": "충전기·보조배터리", "done": false},
-    {"id": "ja-7", "group": "J 아빠 가방", "text": "예약 확인", "done": false},
-    {"id": "ja-8", "group": "J 아빠 가방", "text": "상비약 (아이 해열제 포함)", "done": false},
-    {"id": "ja-9", "group": "J 아빠 가방", "text": "110V 어댑터 (돼지코)", "done": false},
-    {"id": "ja-10", "group": "J 아빠 가방", "text": "입국 QR 준비", "done": false},
-    {"id": "ja-11", "group": "J 아빠 가방", "text": "데이터 (유심·로밍)", "done": false},
-    {"id": "jc-1", "group": "J 캐리어", "text": "아빠 옷", "done": false},
-    {"id": "jc-2", "group": "J 캐리어", "text": "아이 옷", "done": false},
-    {"id": "jc-3", "group": "J 캐리어", "text": "세면도구", "done": false},
-    {"id": "jc-4", "group": "J 캐리어", "text": "나머지 여벌", "done": false},
-    {"id": "jc-5", "group": "J 캐리어", "text": "아빠·아이 겉옷·방한용품", "done": false},
-    {"id": "bf-1", "group": "출발 전", "text": "L 입장권 확인", "done": false},
-    {"id": "bf-2", "group": "출발 전", "text": "숙소 늦은 도착 연락", "done": false},
-    {"id": "bf-3", "group": "출발 전", "text": "차 기름", "done": false},
-    {"id": "bf-4", "group": "출발 전", "text": "집 문단속", "done": false}
+    {
+      "id": "ch-1",
+      "group": "CH 엄마 가방",
+      "text": "지갑",
+      "done": false
+    },
+    {
+      "id": "ch-2",
+      "group": "CH 엄마 가방",
+      "text": "충전기·보조배터리",
+      "done": false
+    },
+    {
+      "id": "ch-3",
+      "group": "CH 엄마 가방",
+      "text": "아이 간식",
+      "done": false
+    },
+    {
+      "id": "ch-4",
+      "group": "CH 엄마 가방",
+      "text": "물티슈",
+      "done": false
+    },
+    {
+      "id": "ch-5",
+      "group": "CH 엄마 가방",
+      "text": "핫팩·장갑",
+      "done": false
+    },
+    {
+      "id": "ch-6",
+      "group": "CH 엄마 가방",
+      "text": "목도리·귀덮개",
+      "done": false
+    },
+    {
+      "id": "st-1",
+      "group": "숙소 가방",
+      "text": "세 식구 날짜별 옷 지퍼백",
+      "done": false
+    },
+    {
+      "id": "st-2",
+      "group": "숙소 가방",
+      "text": "세면도구",
+      "done": false
+    },
+    {
+      "id": "st-3",
+      "group": "숙소 가방",
+      "text": "상비약",
+      "done": false
+    },
+    {
+      "id": "st-4",
+      "group": "숙소 가방",
+      "text": "H 편한 옷 (수영복 불필요)",
+      "done": false
+    },
+    {
+      "id": "ja-1",
+      "group": "J 아빠 가방",
+      "text": "서류 (2명분)",
+      "done": false
+    },
+    {
+      "id": "ja-2",
+      "group": "J 아빠 가방",
+      "text": "현금·지갑",
+      "done": false
+    },
+    {
+      "id": "ja-3",
+      "group": "J 아빠 가방",
+      "text": "아이 간식",
+      "done": false
+    },
+    {
+      "id": "ja-4",
+      "group": "J 아빠 가방",
+      "text": "아이 여벌옷 1벌",
+      "done": false
+    },
+    {
+      "id": "ja-5",
+      "group": "J 아빠 가방",
+      "text": "물티슈",
+      "done": false
+    },
+    {
+      "id": "ja-6",
+      "group": "J 아빠 가방",
+      "text": "충전기·보조배터리",
+      "done": false
+    },
+    {
+      "id": "ja-7",
+      "group": "J 아빠 가방",
+      "text": "예약 확인",
+      "done": false
+    },
+    {
+      "id": "ja-8",
+      "group": "J 아빠 가방",
+      "text": "상비약 (아이 해열제 포함)",
+      "done": false
+    },
+    {
+      "id": "ja-9",
+      "group": "J 아빠 가방",
+      "text": "110V 어댑터 (돼지코)",
+      "done": false
+    },
+    {
+      "id": "ja-10",
+      "group": "J 아빠 가방",
+      "text": "입국 QR 준비",
+      "done": false
+    },
+    {
+      "id": "ja-11",
+      "group": "J 아빠 가방",
+      "text": "데이터 (유심·로밍)",
+      "done": false
+    },
+    {
+      "id": "jc-1",
+      "group": "J 캐리어",
+      "text": "아빠 옷",
+      "done": false
+    },
+    {
+      "id": "jc-2",
+      "group": "J 캐리어",
+      "text": "아이 옷",
+      "done": false
+    },
+    {
+      "id": "jc-3",
+      "group": "J 캐리어",
+      "text": "세면도구",
+      "done": false
+    },
+    {
+      "id": "jc-4",
+      "group": "J 캐리어",
+      "text": "나머지 여벌",
+      "done": false
+    },
+    {
+      "id": "jc-5",
+      "group": "J 캐리어",
+      "text": "아빠·아이 겉옷·방한용품",
+      "done": false
+    },
+    {
+      "id": "bf-1",
+      "group": "출발 전",
+      "text": "L 입장권 확인",
+      "done": false
+    },
+    {
+      "id": "bf-2",
+      "group": "출발 전",
+      "text": "숙소 늦은 도착 연락",
+      "done": false
+    },
+    {
+      "id": "bf-3",
+      "group": "출발 전",
+      "text": "차 기름",
+      "done": false
+    },
+    {
+      "id": "bf-4",
+      "group": "출발 전",
+      "text": "집 문단속",
+      "done": false
+    }
   ],
-  "updated_at": "2026-12-23T05:02:40+09:00",
-  "updated_label": "12/23 05:02",
+  "updated_at": "2026-12-24T05:03:19+09:00",
+  "updated_label": "12/24 05:03",
   "place": "서울 동작구 상도동",
   "events": [
     {
@@ -105,56 +255,56 @@
     }
   ],
   "weather_snapshot": {
-    "time": "04:54",
-    "temp": 2,
-    "feels": 3,
-    "condition_ko": "흐림",
+    "time": "04:57",
+    "temp": 1,
+    "feels": 0,
+    "condition_ko": "맑음",
     "slots": [
       {
         "label": "아침 8시",
-        "temp": 2,
-        "condition_ko": "흐림",
-        "precip": 0
-      },
-      {
-        "label": "점심 12시",
-        "temp": 6,
-        "condition_ko": "흐림",
-        "precip": 0
-      },
-      {
-        "label": "저녁 18시",
-        "temp": 7,
+        "temp": -1,
         "condition_ko": "대체로 흐림",
         "precip": 0
       },
       {
+        "label": "점심 12시",
+        "temp": 3,
+        "condition_ko": "대체로 흐림",
+        "precip": 0
+      },
+      {
+        "label": "저녁 18시",
+        "temp": 3,
+        "condition_ko": "흐림",
+        "precip": 0
+      },
+      {
         "label": "밤 0시",
-        "temp": 5,
-        "condition_ko": "대체로 맑음",
+        "temp": 1,
+        "condition_ko": "흐림",
         "precip": 0
       }
     ],
     "days": [
       {
-        "date": "2026-12-23",
-        "condition_ko": "이슬비",
-        "high": 8,
-        "low": 2,
-        "precip": 43
-      },
-      {
         "date": "2026-12-24",
-        "condition_ko": "흐림",
-        "high": 5,
+        "condition_ko": "대체로 흐림",
+        "high": 6,
         "low": -1,
         "precip": 0
       },
       {
         "date": "2026-12-25",
         "condition_ko": "구름 조금",
-        "high": 2,
+        "high": 1,
         "low": -10,
+        "precip": 0
+      },
+      {
+        "date": "2026-12-26",
+        "condition_ko": "맑음",
+        "high": -7,
+        "low": -13,
         "precip": 0
       }
     ],
@@ -163,11 +313,11 @@
       "station": "관악구",
       "observed": "04:00",
       "pm10": {
-        "value": 45,
+        "value": 42,
         "grade": "보통"
       },
       "pm25": {
-        "value": 33,
+        "value": 29,
         "grade": "보통"
       }
     }
