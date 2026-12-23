@@ -1,0 +1,27 @@
+name: Add Coupon from iOS Shortcut
+
+on:
+  repository_dispatch:
+    types: [add-coupon]
+
+permissions:
+  contents: write
+
+jobs:
+  add-coupon:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse coupon and update data.json
+        env:
+          COUPON_TEXT: ${{ github.event.client_payload.text }}
+        run: python3 parse_coupon.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "kynas-home-bot"
+          git config user.email "actions@github.com"
+          if ! git diff --quiet data.json; then
+            git add data.json
+            git commit -m "Add coupon from SMS"
+            git push
+          fi
