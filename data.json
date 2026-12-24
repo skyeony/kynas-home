@@ -182,8 +182,8 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-24T05:03:19+09:00",
-  "updated_label": "12/24 05:03",
+  "updated_at": "2026-12-25T05:01:59+09:00",
+  "updated_label": "12/25 05:01",
   "place": "서울 동작구 상도동",
   "events": [
     {
@@ -255,72 +255,16 @@
     }
   ],
   "weather_snapshot": {
-    "time": "04:57",
-    "temp": 1,
-    "feels": 0,
-    "condition_ko": "맑음",
-    "slots": [
-      {
-        "label": "아침 8시",
-        "temp": -1,
-        "condition_ko": "대체로 흐림",
-        "precip": 0
-      },
-      {
-        "label": "점심 12시",
-        "temp": 3,
-        "condition_ko": "대체로 흐림",
-        "precip": 0
-      },
-      {
-        "label": "저녁 18시",
-        "temp": 3,
-        "condition_ko": "흐림",
-        "precip": 0
-      },
-      {
-        "label": "밤 0시",
-        "temp": 1,
-        "condition_ko": "흐림",
-        "precip": 0
-      }
-    ],
-    "days": [
-      {
-        "date": "2026-12-24",
-        "condition_ko": "대체로 흐림",
-        "high": 6,
-        "low": -1,
-        "precip": 0
-      },
-      {
-        "date": "2026-12-25",
-        "condition_ko": "구름 조금",
-        "high": 1,
-        "low": -10,
-        "precip": 0
-      },
-      {
-        "date": "2026-12-26",
-        "condition_ko": "맑음",
-        "high": -7,
-        "low": -13,
-        "precip": 0
-      }
-    ],
-    "air": {
-      "available": true,
-      "station": "관악구",
-      "observed": "04:00",
-      "pm10": {
-        "value": 42,
-        "grade": "보통"
-      },
-      "pm25": {
-        "value": 29,
-        "grade": "보통"
-      }
-    }
+    "temp": 2,
+    "condition": "맑음(오후 급추위)",
+    "low": -11,
+    "high": 3,
+    "rain": 0,
+    "pm10": 75,
+    "pm10_grade": "보통",
+    "pm25": 58,
+    "pm25_grade": "나쁨",
+    "updated_at": "2026-12-25 05:00"
   },
   "shopping_list": [
     {
