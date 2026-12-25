@@ -182,8 +182,8 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-25T05:01:59+09:00",
-  "updated_label": "12/25 05:01",
+  "updated_at": "2026-12-26T05:02:10+09:00",
+  "updated_label": "12/26 05:02",
   "place": "서울 동작구 상도동",
   "events": [
     {
@@ -255,16 +255,16 @@
     }
   ],
   "weather_snapshot": {
-    "temp": 2,
-    "condition": "맑음(오후 급추위)",
-    "low": -11,
-    "high": 3,
+    "temp": -13,
+    "condition": "맑음(강추위)",
+    "low": -13,
+    "high": -6,
     "rain": 0,
-    "pm10": 75,
-    "pm10_grade": "보통",
-    "pm25": 58,
-    "pm25_grade": "나쁨",
-    "updated_at": "2026-12-25 05:00"
+    "pm10": 18,
+    "pm10_grade": "좋음",
+    "pm25": 6,
+    "pm25_grade": "좋음",
+    "updated_at": "2026-12-26 05:00"
   },
   "shopping_list": [
     {
