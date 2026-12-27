@@ -158,6 +158,54 @@
       "done": false
     },
     {
+      "id": "jc-6",
+      "group": "J 캐리어",
+      "text": "속옷·양말(날짜 수+여분 1~2벌)",
+      "done": false
+    },
+    {
+      "id": "jc-7",
+      "group": "J 캐리어",
+      "text": "잠옷",
+      "done": false
+    },
+    {
+      "id": "jc-8",
+      "group": "J 캐리어",
+      "text": "로션·립밤",
+      "done": false
+    },
+    {
+      "id": "jc-9",
+      "group": "J 캐리어",
+      "text": "빨랫감 봉투·지퍼백",
+      "done": false
+    },
+    {
+      "id": "jc-10",
+      "group": "J 캐리어",
+      "text": "접는 우산",
+      "done": false
+    },
+    {
+      "id": "jc-11",
+      "group": "J 캐리어",
+      "text": "아이 여분 신발",
+      "done": false
+    },
+    {
+      "id": "jc-12",
+      "group": "J 캐리어",
+      "text": "접이식 보조가방",
+      "done": false
+    },
+    {
+      "id": "jc-13",
+      "group": "J 캐리어",
+      "text": "아이 숟가락·포크·장난감·책",
+      "done": false
+    },
+    {
       "id": "bf-1",
       "group": "출발 전",
       "text": "L 입장권 확인",
