@@ -230,8 +230,8 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-27T05:01:02+09:00",
-  "updated_label": "12/27 05:01",
+  "updated_at": "2026-12-27T22:24:25+09:00",
+  "updated_label": "12/27 22:24",
   "place": "서울 동작구 상도동",
   "events": [
     {
@@ -261,45 +261,34 @@
   },
   "ddays": [
     {
-      "date": "2026-12-27",
-      "end": "2026-12-30",
-      "label": "J",
-      "emoji": "🧳"
-    },
-    {
-      "date": "2026-12-28",
-      "label": "종합부동산세 납부 마감",
-      "emoji": "🏠"
-    },
-    {
       "date": "2026-12-31",
       "label": "IRP 300만원 납입",
-      "emoji": "🐷"
+      "src": "calendar"
     },
     {
       "date": "2026-12-31",
       "label": "관리비 납부 마감",
-      "emoji": "💡"
+      "src": "calendar"
     },
     {
       "date": "2027-01-06",
       "label": "유하생일",
-      "emoji": "🎂"
+      "src": "calendar"
     },
     {
       "date": "2027-01-09",
       "label": "신년회 · 키즈카페 모임",
-      "emoji": "🎉"
+      "src": "calendar"
     },
     {
       "date": "2027-01-23",
       "label": "성장발표회",
-      "emoji": "🎉"
+      "src": "calendar"
     },
     {
       "date": "2027-02-02",
       "label": "아버님생신",
-      "emoji": "🎂"
+      "src": "calendar"
     }
   ],
   "weather_snapshot": {
