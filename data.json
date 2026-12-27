@@ -230,31 +230,10 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-27T22:24:25+09:00",
-  "updated_label": "12/27 22:24",
+  "updated_at": "2026-12-28T05:02:52+09:00",
+  "updated_label": "12/28 05:02",
   "place": "서울 동작구 상도동",
-  "events": [
-    {
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "all_day": false,
-      "time": "17:45",
-      "end_time": "18:45",
-      "title": "Jenny영어",
-      "calendar": "노",
-      "source": "iPhone"
-    },
-    {
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "all_day": false,
-      "time": "17:45",
-      "end_time": "18:45",
-      "title": "Jay영어",
-      "calendar": "노",
-      "source": "iPhone"
-    }
-  ],
+  "events": [],
   "meal_plans": {
     "2026-12-21": "오전(310kcal): 요거트 150g(200kcal)·사과 1개(110kcal) / 3시(350kcal): 고구마 1개(200kcal)·까망베르 2개(150kcal) / 저녁(790kcal): 목심 150g(400kcal)·밥 ⅔공기(200kcal)·두부·채소(190kcal) (1,450kcal)",
     "2026-12-22": "아침(완료, 150kcal): 그래놀라 2/3·그릭요거트 / 점심(완료, 415kcal): 쁘띠유부초밥 4피스 / 추천 저녁(840kcal): 소불고기 200g(430)·두부부침 반 모(180)·밥 ⅔공기(200)·김치(30) + 후식 대추차 1포(55) (하루 합계 1,460kcal)"
@@ -292,16 +271,18 @@
     }
   ],
   "weather_snapshot": {
-    "temp": -12,
+    "updated": "2026-12-28 05:03",
+    "location": "상도동",
+    "temp": 0,
+    "feels_like": -1,
+    "high": 2,
+    "low": -3,
     "condition": "눈",
-    "low": -12,
-    "high": -1,
-    "rain": 50,
-    "pm10": 15,
-    "pm10_grade": "좋음",
-    "pm25": 7,
-    "pm25_grade": "좋음",
-    "updated_at": "2026-12-27 05:00"
+    "precip_prob": 63,
+    "pm10": 32,
+    "pm25": 17,
+    "air_grade": "보통",
+    "summary": "05~06시 눈, 낮 맑음 2° / -3°"
   },
   "shopping_list": [
     {
