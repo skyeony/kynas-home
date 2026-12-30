@@ -230,8 +230,8 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-30T14:43:25+09:00",
-  "updated_label": "12/30 14:43",
+  "updated_at": "2026-12-30T16:39:40+09:00",
+  "updated_label": "12/30 16:39",
   "place": "서울 동작구 상도동",
   "events": [],
   "meal_plans": {
@@ -361,14 +361,5 @@
       "category": "생리대"
     }
   ],
-  "coupons": [
-    {
-      "id": "costco-1a2c571b5000bfc5",
-      "title": "코스트코 온라인 바우처 (5천원)",
-      "code": "GZ24-8AY8-CSKH-WLRE",
-      "expiry": "2027-02-27",
-      "memo": "코스트코 온라인몰 메일 (2026/12/21-27 그로서리 행사)",
-      "used": false
-    }
-  ]
+  "coupons": []
 }
