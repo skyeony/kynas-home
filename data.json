@@ -230,8 +230,8 @@
       "done": false
     }
   ],
-  "updated_at": "2026-12-31T05:03:59+09:00",
-  "updated_label": "12/31 05:03",
+  "updated_at": "2027-01-01T05:02:17+09:00",
+  "updated_label": "1/01 05:02",
   "place": "서울 동작구 상도동",
   "events": [],
   "meal_plans": {
@@ -239,16 +239,6 @@
     "2026-12-22": "아침(완료, 150kcal): 그래놀라 2/3·그릭요거트 / 점심(완료, 415kcal): 쁘띠유부초밥 4피스 / 추천 저녁(840kcal): 소불고기 200g(430)·두부부침 반 모(180)·밥 ⅔공기(200)·김치(30) + 후식 대추차 1포(55) (하루 합계 1,460kcal)"
   },
   "ddays": [
-    {
-      "date": "2026-12-31",
-      "label": "IRP 300만원 납입",
-      "src": "calendar"
-    },
-    {
-      "date": "2026-12-31",
-      "label": "관리비 납부 마감",
-      "src": "calendar"
-    },
     {
       "date": "2027-01-06",
       "label": "유하생일",
@@ -271,18 +261,18 @@
     }
   ],
   "weather_snapshot": {
-    "updated": "2026-12-31 05:02",
+    "updated": "2027-01-01 05:02",
     "location": "상도동",
-    "temp": -1,
-    "feels_like": 0,
-    "high": 3,
-    "low": -9,
-    "condition": "눈",
-    "precip_prob": 63,
-    "pm10": 35,
-    "pm25": 24,
-    "air_grade": "보통",
-    "summary": "눈 3° / -9°"
+    "temp": -12,
+    "feels_like": -21,
+    "high": -6,
+    "low": -13,
+    "condition": "맑음",
+    "precip_prob": 0,
+    "pm10": 26,
+    "pm25": 5,
+    "air_grade": "좋음",
+    "summary": "맑음 -6° / -13°"
   },
   "shopping_list": [
     {
